@@ -45,7 +45,7 @@ export default async function Home() {
               <a href="#contact" className="btn btn-y btn-lg"><span>Start a project →</span></a>
               <a href="#services" className="btn btn-o btn-lg"><span>Explore services</span></a>
             </div>
-            <p className="trust label rise d3" data-rv="1"><span><i className="rec-sq" aria-hidden="true" />2 clients live</span><span>Fixed quote first</span><span>You own everything</span></p>
+            <p className="trust label rise d3" data-rv="1"><a className="trust-new" href="#work"><i className="rec-sq" aria-hidden="true" />Now live: Venturesathi, BPO for insurers + lenders ↓</a><span>Fixed quote first</span><span>You own everything</span></p>
           </div>
           <div className="hero-art"><DitherCanvas kind="field" mode="top" cell={6} opts={{ fn: 'sphere', fg: Y, pix: true }} /></div>
         </div>
@@ -88,7 +88,7 @@ export default async function Home() {
 
       <section className="sec" id="work">
         <div className="wrap">
-          <SectionHead kicker="02 — Work" title={'Our first clients are\u00a0live.'} lead="Hello Nails, a nail studio in Bhubaneswar, launched with a website, local SEO and print from 10sec. Venturesathi, a BPO for insurers and lenders, got a revamped WordPress site, new content and SEO + AEO. Below them, two self-initiated concept sites. Every card plays a scroll-through." />
+          <SectionHead kicker="02 — Work" title={'Our first clients are\u00a0live.'} lead="Venturesathi, a BPO for insurers and lenders across India, got a revamped WordPress site, rewritten content and SEO + AEO from 10sec. Hello Nails, a nail studio in Bhubaneswar, launched with a website, local SEO and print. Below them, two self-initiated concept sites. Every card plays a scroll-through." />
           <WorkGrid items={concepts} />
         </div>
       </section>
