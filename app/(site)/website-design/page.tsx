@@ -83,7 +83,7 @@ export default function WebsiteDesign() {
 
       <section className="sec" id="work">
         <div className="wrap">
-          <SectionHead kicker="Portfolio" title="Sites we've built." lead="Our first client site is live, alongside two self-initiated concepts. Hover a card to watch it scroll, or open it to try it yourself." />
+          <SectionHead kicker="Portfolio" title="Sites we've built." lead="Our first two client sites are live, alongside two self-initiated concepts. Hover a card to watch it scroll, or open it to try it yourself." />
           <WorkGrid items={concepts} />
         </div>
       </section>
